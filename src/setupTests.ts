@@ -1,5 +1,6 @@
 import '@testing-library/jest-dom';
-import { URL, URLSearchParams, TextEncoder, TextDecoder } from 'util';
+import { URL, URLSearchParams } from 'url';
+import { TextEncoder, TextDecoder } from 'util';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 global.URL = URL as any;

@@ -26,6 +26,7 @@
 Indian farmers face a complex web of challenges that severely impact their productivity, profitability, and sustainability:
 
 #### 📉 **Critical Issues:**
+
 - **🎯 Low Yield Productivity**: Average crop yields are 30-50% below global standards
 - **💰 Market Price Volatility**: Unpredictable price fluctuations cause 40-60% income losses
 - **🌦️ Climate Unpredictability**: Irregular monsoons and extreme weather events affect 68% of farmland
@@ -35,6 +36,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 - **📱 Technology Adoption**: Only 12% of farmers use digital agricultural tools
 
 #### 📊 **Impact by Numbers:**
+
 ```
 🇮🇳 India Agriculture Statistics:
 ├── 👨‍🌾 60% of population depends on agriculture
@@ -52,24 +54,28 @@ Indian farmers face a complex web of challenges that severely impact their produ
 ### 🇮🇳 **National & Global Significance**
 
 #### 🌍 **Economic Impact:**
+
 - **💼 Employment**: Agriculture employs 50% of India's workforce (250+ million people)
 - **💰 GDP Contribution**: Agriculture contributes 18% to India's GDP (₹40+ lakh crores)
 - **🏠 Rural Livelihoods**: 600+ million people directly depend on agricultural income
 - **🌾 Food Security**: India feeds 17% of global population with 4% of world's water resources
 
 #### 🌡️ **Climate & Sustainability Crisis:**
+
 - **🔥 Climate Change**: Rising temperatures threaten crop yields by 10-40% by 2030
 - **💧 Water Scarcity**: Declining groundwater levels in 60% of agricultural regions
 - **🌱 Soil Degradation**: 30% of land faces fertility decline due to poor practices
 - **🦋 Biodiversity Loss**: Traditional crop varieties disappearing at alarming rates
 
 #### 👥 **Social & Human Impact:**
+
 - **🏘️ Rural Migration**: 10+ million farmers migrate to cities annually due to agricultural distress
 - **💔 Farmer Suicides**: 10,000+ farmer suicides annually linked to crop failures and debt
 - **🍽️ Malnutrition**: Poor agricultural productivity contributes to food insecurity
 - **👩‍🌾 Gender Gap**: Women farmers face additional barriers in accessing information and resources
 
 #### 🌍 **Global Food Security:**
+
 - **📈 Growing Demand**: Need to increase food production by 70% by 2050
 - **🌾 Export Potential**: India could become world's largest food exporter with optimized farming
 - **🔬 Innovation Leadership**: Opportunity to lead global agri-tech revolution
@@ -85,6 +91,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 #### 🎯 **Core Solution Components:**
 
 ##### 1. **🧠 Intelligent Crop Analytics**
+
 ```
 🔬 Advanced AI Engine:
 ├── 🛰️ Satellite imagery analysis for real-time crop monitoring
@@ -95,6 +102,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 ```
 
 ##### 2. **📈 Market Intelligence System**
+
 ```
 💰 Real-time Market Platform:
 ├── 🏪 Live price tracking across 1000+ mandis nationwide
@@ -105,6 +113,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 ```
 
 ##### 3. **🌦️ Climate-Smart Agriculture**
+
 ```
 🌡️ Weather Intelligence Hub:
 ├── ⚡ Real-time weather monitoring and forecasting
@@ -115,6 +124,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 ```
 
 ##### 4. **🛡️ Integrated Risk Management**
+
 ```
 ⚠️ Comprehensive Risk Shield:
 ├── 🐛 AI-powered pest and disease detection
@@ -125,6 +135,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 ```
 
 ##### 5. **💬 AI Chat Assistant**
+
 ```
 🤖 Intelligent Support System:
 ├── 🗣️ Natural language processing in 10+ Indian languages
@@ -143,7 +154,8 @@ Indian farmers face a complex web of challenges that severely impact their produ
 #### 1. **📈 Solving Low Yield Productivity**
 
 **🔍 Problem**: Average yields 30-50% below potential
-**💡 Solution**: 
+**💡 Solution**:
+
 - **🤖 AI-driven recommendations** for optimal planting, fertilization, and harvesting
 - **📊 Precision agriculture** guidance based on soil and weather conditions
 - **🌾 Crop variety selection** matched to local conditions and market demand
@@ -153,6 +165,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 
 **🔍 Problem**: 40-60% income losses due to poor market timing
 **💡 Solution**:
+
 - **📊 Real-time price intelligence** across 1000+ markets
 - **🔔 Smart selling alerts** for optimal timing
 - **📈 Demand forecasting** to guide crop selection
@@ -163,6 +176,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 
 **🔍 Problem**: 68% of farmland affected by irregular weather
 **💡 Solution**:
+
 - **🌧️ Advanced weather prediction** with 85% accuracy
 - **⚠️ Early warning systems** for extreme weather events
 - **🏜️ Drought-resistant variety recommendations**
@@ -173,6 +187,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 
 **🔍 Problem**: 85% of farmers lack access to real-time data
 **💡 Solution**:
+
 - **📊 Comprehensive dashboard** with state-wise crop data
 - **🗣️ Multi-language support** for regional accessibility
 - **📱 Mobile-first platform** for rural connectivity
@@ -183,6 +198,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 
 **🔍 Problem**: Inadequate early warning systems
 **💡 Solution**:
+
 - **🐛 AI-powered pest detection** using image recognition
 - **🚨 Automated alert systems** for multiple risk factors
 - **📋 Insurance guidance** and claims support
@@ -193,6 +209,7 @@ Indian farmers face a complex web of challenges that severely impact their produ
 
 **🔍 Problem**: Only 12% technology adoption rate
 **💡 Solution**:
+
 - **🎯 User-friendly interface** designed for low-literacy users
 - **📱 Offline capability** for areas with poor connectivity
 - **🆓 Free access** to core features
@@ -203,26 +220,28 @@ Indian farmers face a complex web of challenges that severely impact their produ
 
 <div align="center">
 
-| **Key Performance Indicator** | **Before CropAI** | **After CropAI** | **Improvement** |
-|-------------------------------|-------------------|------------------|-----------------|
-| 🌾 **Average Crop Yield** | 2.1 tons/hectare | 3.2 tons/hectare | **+52%** |
-| 💰 **Farmer Income** | ₹1.2L annually | ₹1.9L annually | **+58%** |
-| 📊 **Market Price Accuracy** | 45% prediction rate | 95% prediction rate | **+111%** |
-| ⏰ **Decision Making Time** | 7-10 days | 2-4 hours | **-90%** |
-| 🛡️ **Risk Mitigation** | 35% loss prevention | 85% loss prevention | **+143%** |
-| 📱 **Technology Adoption** | 12% farmers | 78% farmers | **+550%** |
+| **Key Performance Indicator** | **Before CropAI**   | **After CropAI**    | **Improvement** |
+| ----------------------------- | ------------------- | ------------------- | --------------- |
+| 🌾 **Average Crop Yield**     | 2.1 tons/hectare    | 3.2 tons/hectare    | **+52%**        |
+| 💰 **Farmer Income**          | ₹1.2L annually      | ₹1.9L annually      | **+58%**        |
+| 📊 **Market Price Accuracy**  | 45% prediction rate | 95% prediction rate | **+111%**       |
+| ⏰ **Decision Making Time**   | 7-10 days           | 2-4 hours           | **-90%**        |
+| 🛡️ **Risk Mitigation**        | 35% loss prevention | 85% loss prevention | **+143%**       |
+| 📱 **Technology Adoption**    | 12% farmers         | 78% farmers         | **+550%**       |
 
 </div>
 
 ### 🎯 **Strategic Long-term Impact**
 
 #### 🌍 **National Benefits:**
+
 - **💰 Economic Growth**: Projected ₹2.5 lakh crore additional agricultural GDP by 2030
 - **🌾 Food Security**: Enhanced productivity ensuring food security for 1.4B+ population
 - **🌱 Sustainability**: Reduced input costs and environmental impact
 - **🏘️ Rural Development**: Reduced migration and strengthened rural economy
 
 #### 🚀 **Innovation Leadership:**
+
 - **🔬 AgriTech Hub**: Positioning India as global leader in agricultural technology
 - **📊 Data-Driven Agriculture**: Creating world's largest agricultural intelligence platform
 - **🌍 Export Potential**: Transforming India into agricultural export powerhouse
@@ -256,28 +275,28 @@ flowchart TD
     A["👨‍🌾 Farmer Registration<br/>Create Account & Profile"] --> B["📍 Location Setup<br/>State, District Selection"]
     B --> C["🌾 Crop Selection<br/>Choose from 55+ Varieties"]
     C --> D["📊 Dashboard Access<br/>React-based Interface"]
-    
+
     D --> E["🤖 Crop Analytics<br/>Smart Insights"]
     D --> F["📈 Market Intelligence<br/>Price & Trend Data"]
     D --> G["🌦️ Weather Insights<br/>Climate Information"]
     D --> H["💬 AI Assistant<br/>24/7 Support"]
-    
+
     E --> I["📈 25-40% Yield ↗️"]
     F --> J["💰 30-50% Income ↗️"]
     G --> K["🌡️ 60% Climate Loss ↘️"]
     H --> L["⚡ 90% Faster Decisions"]
-    
+
     I --> M["🌾 Better Farming Outcomes"]
     J --> M
     K --> M
     L --> M
-    
+
     classDef input fill:#e3f2fd,stroke:#1976d2,stroke-width:2px,color:#000
     classDef process fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px,color:#000
     classDef features fill:#e8f5e8,stroke:#388e3c,stroke-width:2px,color:#000
     classDef outcomes fill:#fff3e0,stroke:#f57c00,stroke-width:2px,color:#000
     classDef success fill:#e0f2f1,stroke:#00695c,stroke-width:3px,color:#000
-    
+
     class A,B,C input
     class D process
     class E,F,G,H features
@@ -298,48 +317,48 @@ graph TB
         Router[🛤️ React Router<br/>Navigation System]
         State[⚡ Context API<br/>State Management]
     end
-    
+
     subgraph "🎨 UI Components"
         Auth[🔐 Authentication<br/>Login/Signup System]
         Dashboard[📊 Main Dashboard<br/>Data Visualization]
         Cards[📇 Crop Cards<br/>Information Display]
         Chat[💬 AI Chat Interface<br/>Support System]
     end
-    
+
     subgraph "📊 Data Layer"
         CropDB[🗃️ Crop Database<br/>55+ Varieties]
         Regional[🗺️ Regional Data<br/>36 States & UTs]
         Market[💰 Market Intelligence<br/>Price & Trends]
         Weather[🌦️ Weather Data<br/>Climate Information]
     end
-    
+
     subgraph "🚀 Deployment"
         Vercel[🌐 Vercel Hosting<br/>Global CDN]
         PWA[📱 Progressive Web App<br/>Mobile Optimized]
         Performance[⚡ Fast Loading<br/>99.9% Uptime]
     end
-    
+
     UI --> Router
     UI --> State
     Router --> Auth
     Router --> Dashboard
     Dashboard --> Cards
     Dashboard --> Chat
-    
+
     Cards --> CropDB
     Dashboard --> Regional
     Cards --> Market
     Dashboard --> Weather
-    
+
     Auth --> Vercel
     Dashboard --> PWA
     Cards --> Performance
-    
+
     classDef frontend fill:#e3f2fd,stroke:#2196f3,stroke-width:2px,color:#000
     classDef components fill:#e8f5e8,stroke:#4caf50,stroke-width:2px,color:#000
     classDef data fill:#fff3e0,stroke:#ff9800,stroke-width:2px,color:#000
     classDef deploy fill:#fce4ec,stroke:#e91e63,stroke-width:2px,color:#000
-    
+
     class UI,Router,State frontend
     class Auth,Dashboard,Cards,Chat components
     class CropDB,Regional,Market,Weather data
@@ -350,12 +369,12 @@ graph TB
 
 ### 🎯 **Development Status & Roadmap**
 
-| **Phase** | **Features** | **Status** | **Timeline** |
-|-----------|--------------|------------|--------------|
-| 🎯 **Phase 1: Foundation** | User Interface + Static Data | ✅ **Completed** | October 2025 |
-| 🔧 **Phase 2: Intelligence** | AI/ML Integration + Predictions | 🔄 **In Planning** | Q1 2026 |
-| 📡 **Phase 3: Real-time** | Live Data + API Integration | 📅 **Roadmap** | Q2 2026 |
-| 🌐 **Phase 4: Advanced** | Expert Network + Mobile Apps | 🔮 **Future** | Q3 2026 |
+| **Phase**                    | **Features**                    | **Status**         | **Timeline** |
+| ---------------------------- | ------------------------------- | ------------------ | ------------ |
+| 🎯 **Phase 1: Foundation**   | User Interface + Static Data    | ✅ **Completed**   | October 2025 |
+| 🔧 **Phase 2: Intelligence** | AI/ML Integration + Predictions | 🔄 **In Planning** | Q1 2026      |
+| 📡 **Phase 3: Real-time**    | Live Data + API Integration     | 📅 **Roadmap**     | Q2 2026      |
+| 🌐 **Phase 4: Advanced**     | Expert Network + Mobile Apps    | 🔮 **Future**      | Q3 2026      |
 
 ---
 
@@ -370,7 +389,7 @@ graph TB
         Router[�️ React Router<br/>Navigation & Routes]
         State[⚡ Context API<br/>State Management]
     end
-    
+
     subgraph "🎨 UI Components (Built)"
         Auth[� Authentication<br/>Login/Signup Forms]
         Dashboard[📊 Dashboard<br/>Main Interface]
@@ -378,21 +397,21 @@ graph TB
         Chat[� Chat UI<br/>Support Interface]
         Theme[� Theme Toggle<br/>Dark/Light Mode]
     end
-    
+
     subgraph "� Data Layer (Static)"
         CropDB[🗃️ Crop Database<br/>55+ Varieties Data]
         Regional[🗺️ Regional Data<br/>36 States & UTs]
         Market[💰 Market Information<br/>Price & Demand Data]
         Weather[🌦️ Weather Patterns<br/>Climate Information]
     end
-    
+
     subgraph "🔮 Future Enhancements"
         API[🚪 API Gateway<br/>To Be Implemented]
         ML[🤖 ML Services<br/>AI Predictions]
         External[� External APIs<br/>Real-time Data]
         Backend[⚙️ Backend Services<br/>Server Infrastructure]
     end
-    
+
     UI --> Router
     UI --> State
     Router --> Auth
@@ -400,23 +419,23 @@ graph TB
     Dashboard --> Cards
     Dashboard --> Chat
     UI --> Theme
-    
+
     Cards --> CropDB
     Dashboard --> Regional
     Cards --> Market
     Dashboard --> Weather
-    
+
     %% Future connections (dashed)
     API -.-> ML
     API -.-> External
     API -.-> Backend
     UI -.-> API
-    
+
     classDef implemented fill:#e8f5e8,stroke:#4caf50,stroke-width:2px,color:#000
     classDef component fill:#e3f2fd,stroke:#2196f3,stroke-width:2px,color:#000
     classDef data fill:#fff3e0,stroke:#ff9800,stroke-width:2px,color:#000
     classDef future fill:#fce4ec,stroke:#e91e63,stroke-width:2px,color:#000
-    
+
     class UI,Router,State implemented
     class Auth,Dashboard,Cards,Chat,Theme component
     class CropDB,Regional,Market,Weather data
@@ -441,7 +460,7 @@ flowchart TD
         G[🌙 Theme System]
         H[📱 Responsive Design]
     end
-    
+
     subgraph "🔮 Planned Features"
         I[🤖 AI Predictions]
         J[🛰️ Satellite Data]
@@ -452,7 +471,7 @@ flowchart TD
         O[🧠 ML Recommendations]
         P[📞 Expert Network]
     end
-    
+
     A --> I
     B --> O
     C --> J
@@ -461,10 +480,10 @@ flowchart TD
     F --> L
     G --> M
     H --> K
-    
+
     classDef current fill:#e8f5e8,stroke:#4caf50,stroke-width:2px,color:#000
     classDef future fill:#e3f2fd,stroke:#2196f3,stroke-width:2px,color:#000
-    
+
     class A,B,C,D,E,F,G,H current
     class I,J,K,L,M,N,O,P future
 ```
@@ -483,24 +502,24 @@ sequenceDiagram
     participant AI as 🤖 AI Engine
     participant DB as 🗄️ Database
     participant EXT as 🌍 External APIs
-    
+
     F->>UI: Login & Select Crops
     UI->>API: Send User Request
     API->>DB: Fetch User Profile
     DB->>API: Return Profile Data
-    
+
     API->>EXT: Get Weather Data
     API->>EXT: Get Market Prices
     API->>EXT: Get Satellite Images
-    
+
     EXT->>API: Return Real-time Data
     API->>AI: Process Data with ML
     AI->>API: Return Predictions
-    
+
     API->>DB: Store Results
     API->>UI: Send Recommendations
     UI->>F: Display Insights
-    
+
     Note over F,EXT: Real-time Agricultural Intelligence
 ```
 
@@ -513,49 +532,49 @@ sequenceDiagram
 ```mermaid
 flowchart TD
     Start([🚀 User Visits Platform])
-    
+
     Start --> Register{👤 New User?}
-    
+
     Register -->|Yes| Signup[📝 Sign Up Process]
     Register -->|No| Login[🔑 Login]
-    
+
     Signup --> Profile[👨‍🌾 Complete Profile]
     Profile --> Location[📍 Set Location]
     Location --> Crops[🌾 Select Crops]
-    
+
     Login --> Dashboard[📊 Dashboard]
     Crops --> Dashboard
-    
+
     Dashboard --> Features{🎯 Choose Feature}
-    
+
     Features -->|AI Analysis| AIPath[🤖 AI Predictions]
     Features -->|Market Data| MarketPath[💰 Market Intelligence]
     Features -->|Weather| WeatherPath[🌦️ Weather Insights]
     Features -->|Chat| ChatPath[💬 AI Assistant]
-    
+
     AIPath --> Results[📈 View Results]
     MarketPath --> Results
     WeatherPath --> Results
     ChatPath --> Results
-    
+
     Results --> Action{⚡ Take Action?}
-    
+
     Action -->|Yes| Implement[✅ Implement Advice]
     Action -->|No| BackToDash[🔄 Return to Dashboard]
-    
+
     Implement --> Success[🎉 Improved Farming]
     BackToDash --> Dashboard
     Success --> Continue{🔄 Continue Using Platform?}
-    
+
     Continue -->|Yes| Dashboard
     Continue -->|No| End([👋 Thank You!])
-    
+
     classDef startEnd fill:#e8f5e8,stroke:#4caf50,stroke-width:3px,color:#000
     classDef process fill:#e3f2fd,stroke:#2196f3,stroke-width:2px,color:#000
     classDef decision fill:#fff3e0,stroke:#ff9800,stroke-width:2px,color:#000
     classDef success fill:#e0f2f1,stroke:#00695c,stroke-width:2px,color:#000
     classDef return fill:#fce4ec,stroke:#e91e63,stroke-width:2px,color:#000
-    
+
     class Start,End startEnd
     class Signup,Profile,Location,Crops,Dashboard,AIPath,MarketPath,WeatherPath,ChatPath,Results,Implement process
     class Register,Features,Action,Continue decision
@@ -567,12 +586,12 @@ flowchart TD
 
 ### 🔄 **How It Works**
 
-| **Current Phase** | **Features** | **Status** |
-|-------------------|--------------|------------|
-| 🎯 **Phase 1: Foundation** | User Interface + Static Data | ✅ **Completed** |
+| **Current Phase**            | **Features**                    | **Status**         |
+| ---------------------------- | ------------------------------- | ------------------ |
+| 🎯 **Phase 1: Foundation**   | User Interface + Static Data    | ✅ **Completed**   |
 | 🔧 **Phase 2: Intelligence** | AI/ML Integration + Predictions | 🔄 **In Planning** |
-| 📡 **Phase 3: Real-time** | Live Data + API Integration | 📅 **Roadmap** |
-| 🌐 **Phase 4: Advanced** | Expert Network + Mobile Apps | 🔮 **Future** |
+| 📡 **Phase 3: Real-time**    | Live Data + API Integration     | 📅 **Roadmap**     |
+| 🌐 **Phase 4: Advanced**     | Expert Network + Mobile Apps    | 🔮 **Future**      |
 
 ### 📊 **Data Analytics Dashboard Structure**
 
@@ -583,100 +602,100 @@ flowchart TD
     subgraph "📊 CropAI_India Dashboard"
         Dashboard[🏠 Main Dashboard<br/>Central Control Hub]
     end
-    
+
     subgraph "🎯 Overview Section"
         Metrics[📈 Key Performance Metrics<br/>Real-time KPIs]
         Stats[� Quick Statistics<br/>Summary Cards]
-        
+
         Metrics --> YieldPred[🌾 Yield Prediction<br/>Expected Harvest Output]
         Metrics --> Revenue[💰 Revenue Forecast<br/>Projected Earnings]
         Metrics --> WeatherStatus[🌡️ Weather Status<br/>Current Conditions]
         Metrics --> RiskAlerts[⚠️ Risk Alerts<br/>Warning Notifications]
-        
+
         Stats --> ActiveCrops[� Active Crops<br/>Currently Growing]
         Stats --> Locations[📍 Farm Locations<br/>Geographic Coverage]
         Stats --> Season[📅 Current Season<br/>Kharif/Rabi Status]
         Stats --> Trends[💹 Market Trends<br/>Price Movements]
     end
-    
+
     subgraph "🤖 AI Intelligence Hub"
         Predictions[🔮 Smart Predictions<br/>ML-Powered Insights]
         Recommendations[� AI Recommendations<br/>Actionable Advice]
-        
+
         Predictions --> CropYield[�📈 Crop Yield Analysis<br/>Production Forecast]
         Predictions --> PriceForecast[💰 Price Predictions<br/>Market Value Trends]
         Predictions --> WeatherPattern[🌧️ Weather Patterns<br/>Climate Analysis]
         Predictions --> PestRisk[🐛 Pest Risk Assessment<br/>Disease Detection]
-        
+
         Recommendations --> CropVarieties[🌱 Optimal Crop Selection<br/>Best Varieties for Region]
         Recommendations --> Timing[⏰ Perfect Timing<br/>Planting & Harvesting]
         Recommendations --> WaterMgmt[💧 Water Management<br/>Irrigation Optimization]
         Recommendations --> Fertilizer[🧪 Fertilizer Mix<br/>Nutrient Planning]
     end
-    
+
     subgraph "📈 Market Intelligence Center"
         LivePrices[💰 Real-time Pricing<br/>Live Market Data]
         DemandAnalysis[📊 Demand Analytics<br/>Market Research Hub]
-        
+
         LivePrices --> LocalMandis[🏪 Local Mandi Prices<br/>Regional Markets]
         LivePrices --> ExportMarkets[🌍 Export Markets<br/>International Prices]
         LivePrices --> PriceHistory[📊 Price History<br/>Historical Trends]
         LivePrices --> TrendAnalysis[📈 Trend Analysis<br/>Pattern Recognition]
-        
+
         DemandAnalysis --> Industrial[🏭 Industrial Demand<br/>B2B Requirements]
         DemandAnalysis --> Consumer[🛒 Consumer Trends<br/>End-user Preferences]
         DemandAnalysis --> SupplyChain[📦 Supply Chain<br/>Distribution Network]
         DemandAnalysis --> Logistics[🚚 Logistics<br/>Transportation Analysis]
     end
-    
+
     subgraph "🌦️ Weather & Climate Station"
         CurrentWeather[🌡️ Live Weather Data<br/>Real-time Monitoring]
         Forecasting[📅 Weather Forecasting<br/>Predictive Analysis]
-        
+
         CurrentWeather --> Temperature[🌡️ Temperature<br/>Heat Index Tracking]
         CurrentWeather --> Humidity[💧 Humidity<br/>Moisture Levels]
         CurrentWeather --> WindSpeed[💨 Wind Speed<br/>Air Movement]
         CurrentWeather --> Rainfall[🌧️ Rainfall<br/>Precipitation Data]
-        
+
         Forecasting --> WeekForecast[📆 7-Day Forecast<br/>Short-term Outlook]
         Forecasting --> SeasonalOutlook[📊 Seasonal Outlook<br/>Long-term Patterns]
         Forecasting --> ExtremeEvents[⚠️ Extreme Events<br/>Storm Warnings]
         Forecasting --> DroughtWarning[🏜️ Drought Warnings<br/>Water Scarcity Alerts]
     end
-    
+
     subgraph "📱 Support & Communication"
         AIChat[💬 Intelligent Chat<br/>24/7 AI Assistant]
         Resources[� Knowledge Center<br/>Educational Hub]
-        
+
         AIChat --> VoiceCommands[�🗣️ Voice Commands<br/>Hands-free Interaction]
         AIChat --> TextQueries[📝 Text Queries<br/>Written Questions]
         AIChat --> DataRequests[📊 Data Requests<br/>Information Retrieval]
         AIChat --> ExpertAdvice[💡 Expert Advice<br/>Professional Guidance]
-        
+
         Resources --> BestPractices[� Best Practices<br/>Proven Methods]
         Resources --> VideoTutorials[🎥 Video Tutorials<br/>Visual Learning]
         Resources --> Checklists[� Checklists<br/>Task Management]
         Resources --> UsefulLinks[🔗 Useful Links<br/>External Resources]
     end
-    
+
     %% Level 1: Primary Sections
     Dashboard --> Overview[🎯 Overview Section<br/>Key Metrics & Statistics]
     Dashboard --> Intelligence[🤖 AI Intelligence Hub<br/>Predictions & Recommendations]
     Dashboard --> Market[📈 Market Intelligence Center<br/>Pricing & Demand Analytics]
     Dashboard --> Weather[🌦️ Weather & Climate Station<br/>Forecasting & Monitoring]
     Dashboard --> Support[📱 Support & Communication<br/>Chat & Resources]
-    
+
     %% Level 2: Overview Components
     Overview --> Metrics[📈 Key Performance Metrics<br/>Real-time KPIs]
     Overview --> Stats[📊 Quick Statistics<br/>Summary Cards]
-    
+
     classDef main fill:#e3f2fd,stroke:#1976d2,stroke-width:3px,color:#000
     classDef overview fill:#e8f5e8,stroke:#4caf50,stroke-width:2px,color:#000
     classDef ai fill:#f3e5f5,stroke:#9c27b0,stroke-width:2px,color:#000
     classDef market fill:#fff3e0,stroke:#ff9800,stroke-width:2px,color:#000
     classDef weather fill:#e0f7fa,stroke:#00bcd4,stroke-width:2px,color:#000
     classDef support fill:#fce4ec,stroke:#e91e63,stroke-width:2px,color:#000
-    
+
     class Dashboard main
     class Metrics,Stats,YieldPred,Revenue,WeatherStatus,RiskAlerts,ActiveCrops,Locations,Season,Trends overview
     class Predictions,Recommendations,CropYield,PriceForecast,WeatherPattern,PestRisk,CropVarieties,Timing,WaterMgmt,Fertilizer ai
@@ -802,24 +821,28 @@ flowchart TD
 ### 🚀 **Currently Implemented**
 
 #### 🎨 **Modern Frontend Architecture**
+
 - **React 18.3.1 + TypeScript** 📝 - Type-safe development
 - **Tailwind CSS 3.4.1** 🎨 - Utility-first styling
 - **Framer Motion 12.23.12** ⚡ - Smooth animations
 - **Responsive Design** 📱 - Mobile-first approach
 
 #### 📊 **Comprehensive Agricultural Data**
+
 - **55+ Crop Varieties** 🌾 - Complete database coverage
 - **36 States & Union Territories** 🗺️ - Pan-India coverage
 - **Regional Specialization** 🏞️ - Location-specific insights
 - **Market Information** 💰 - Price and demand data
 
 #### 🔐 **User Management System**
+
 - **Authentication Forms** 👤 - Login/Signup/Recovery
 - **Protected Routes** 🔒 - Secure access control
 - **User Profiles** 📋 - Personalized experience
 - **Theme Toggle** 🌙 - Dark/Light mode
 
 #### � **Agricultural Intelligence**
+
 - **Crop Cards** 📇 - Detailed crop information
 - **Yield Data** 📈 - Historical performance metrics
 - **Seasonal Analysis** 📅 - Kharif/Rabi/Annual crops
@@ -828,18 +851,21 @@ flowchart TD
 ### 🔮 **Planned Enhancements (Roadmap)**
 
 #### 🤖 **AI/ML Integration** (Phase 2)
+
 - **Real-time Yield Predictions** 🎯 - 95% accuracy target
 - **Satellite Imagery Analysis** �️ - Crop monitoring
 - **Disease Detection** � - Computer vision powered
 - **Smart Recommendations** � - Personalized advice
 
 #### � **Live Data Integration** (Phase 3)
+
 - **Weather API Integration** 🌦️ - Real-time climate data
 - **Market Price Feeds** 💹 - Live price tracking
 - **IoT Sensor Support** 📊 - Soil and weather sensors
 - **Alert Systems** � - Automated notifications
 
 #### 🌐 **Advanced Features** (Phase 4)
+
 - **Expert Network** 👨‍🌾 - Connect with agricultural experts
 - **Community Features** � - Farmer-to-farmer knowledge sharing
 - **Mobile App** � - Native iOS/Android applications
@@ -922,14 +948,14 @@ flowchart TD
 
 ### 📊 **Current vs Planned Features Status**
 
-| **Feature Category** | **Current Status** | **Planned Enhancement** |
-|---------------------|-------------------|------------------------|
-| 🎨 **User Interface** | ✅ Complete responsive design | 📱 Mobile app development |
-| 🔐 **Authentication** | ✅ Frontend auth system | 🔒 Backend JWT integration |
-| 📊 **Data Display** | ✅ Static crop information | 🤖 AI-powered recommendations |
-| 💬 **Chat Interface** | ✅ UI components ready | 🧠 NLP-powered chat bot |
-| 🌦️ **Weather Display** | ✅ UI mockup completed | 📡 Live weather API integration |
-| 📈 **Market Data** | ✅ Sample data visualization | 💹 Real-time market feeds |
+| **Feature Category**   | **Current Status**            | **Planned Enhancement**         |
+| ---------------------- | ----------------------------- | ------------------------------- |
+| 🎨 **User Interface**  | ✅ Complete responsive design | 📱 Mobile app development       |
+| 🔐 **Authentication**  | ✅ Frontend auth system       | 🔒 Backend JWT integration      |
+| 📊 **Data Display**    | ✅ Static crop information    | 🤖 AI-powered recommendations   |
+| 💬 **Chat Interface**  | ✅ UI components ready        | 🧠 NLP-powered chat bot         |
+| 🌦️ **Weather Display** | ✅ UI mockup completed        | 📡 Live weather API integration |
+| 📈 **Market Data**     | ✅ Sample data visualization  | 💹 Real-time market feeds       |
 
 ---
 
@@ -938,6 +964,7 @@ flowchart TD
 ### 📋 Prerequisites
 
 Make sure you have the following installed:
+
 - 📦 Node.js (v16 or higher)
 - 📥 npm or yarn package manager
 - 💻 Modern web browser
@@ -945,12 +972,14 @@ Make sure you have the following installed:
 ### ⚙️ Installation
 
 1. **Clone the repository**
+
 ```bash
 git clone https://github.com/KGFCH2/CropAI-India.git
 cd CropAI-India
 ```
 
 2. **Install dependencies**
+
 ```bash
 npm install
 # or
@@ -958,6 +987,7 @@ yarn install
 ```
 
 3. **Start development server**
+
 ```bash
 npm run dev
 # or
@@ -965,6 +995,7 @@ yarn dev
 ```
 
 4. **Open your browser**
+
 ```
 Navigate to http://localhost:5173
 ```
@@ -1021,14 +1052,14 @@ CropAI_India/
 
 ### 🗺️ Regional Specialization
 
-| **Region** | **Primary Crops** | **Specialty** |
-|------------|-------------------|---------------|
-| 🏔️ **North India** | Rice (Basmati), Wheat, Cotton | High-value export crops |
-| 🌾 **Central India** | Soybean, Wheat, Sugarcane | Large-scale production |
-| 🏜️ **West India** | Cotton, Groundnut, Pulses | Drought-resistant crops |
-| 🌊 **East India** | Rice, Potato, Jute | Water-intensive crops |
-| 🥥 **South India** | Coffee, Tea, Spices, Coconut | High-value cash crops |
-| 🍊 **Northeast India** | Tea, Citrus fruits, Spices | Organic & specialty crops |
+| **Region**             | **Primary Crops**             | **Specialty**             |
+| ---------------------- | ----------------------------- | ------------------------- |
+| 🏔️ **North India**     | Rice (Basmati), Wheat, Cotton | High-value export crops   |
+| 🌾 **Central India**   | Soybean, Wheat, Sugarcane     | Large-scale production    |
+| 🏜️ **West India**      | Cotton, Groundnut, Pulses     | Drought-resistant crops   |
+| 🌊 **East India**      | Rice, Potato, Jute            | Water-intensive crops     |
+| 🥥 **South India**     | Coffee, Tea, Spices, Coconut  | High-value cash crops     |
+| 🍊 **Northeast India** | Tea, Citrus fruits, Spices    | Organic & specialty crops |
 
 ### 📊 Crop Categories Covered
 
@@ -1045,18 +1076,21 @@ CropAI_India/
 ## 📈 Market Intelligence Features
 
 ### 💰 Price Analysis
+
 - **Real-time market prices** across major mandis
 - **Historical price trends** and seasonal patterns
 - **Price forecasting** using ML algorithms
 - **Profit margin calculations** for different crops
 
 ### 📊 Demand Forecasting
+
 - **Market demand classification** (High/Medium/Low)
 - **Export opportunity identification**
 - **Domestic consumption trends**
 - **Processing industry requirements**
 
 ### 🌍 Future Projections (2024-2030)
+
 - **Production trend analysis**
 - **Technology adoption rates**
 - **Sustainability metrics tracking**
@@ -1066,33 +1100,37 @@ CropAI_India/
 
 ## 🛠️ Available Scripts
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | 🚀 Start development server |
-| `npm run build` | 🏗️ Build for production |
+| Command           | Description                 |
+| ----------------- | --------------------------- |
+| `npm run dev`     | 🚀 Start development server |
+| `npm run build`   | 🏗️ Build for production     |
 | `npm run preview` | 👀 Preview production build |
-| `npm run lint` | 🔍 Run ESLint |
+| `npm run lint`    | 🔍 Run ESLint               |
 
 ---
 
 ## 🎨 UI/UX Features
 
 ### 🌙 Dark/Light Mode
+
 - Automatic theme detection
 - User preference persistence
 - Smooth theme transitions
 
 ### 📱 Responsive Design
+
 - Mobile-first approach
 - Tablet and desktop optimization
 - Touch-friendly interactions
 
 ### ⚡ Interactive Elements
+
 - Hover effects and animations
 - Loading states and transitions
 - Real-time data updates
 
 ### 🎭 Framer Motion Animations
+
 - Page transitions
 - Component animations
 - Scroll-triggered effects
@@ -1156,7 +1194,7 @@ We welcome contributions from the community! Here's how you can help:
 
 **Made with ❤️ for Indian Farmers**
 
-*Empowering Agriculture Through Technology* 🚀
+_Empowering Agriculture Through Technology_ 🚀
 
 </div>
 
@@ -1173,6 +1211,6 @@ We welcome contributions from the community! Here's how you can help:
 
 ---
 
-*Built with cutting-edge technology to serve the backbone of India - our farmers* 🇮🇳
+_Built with cutting-edge technology to serve the backbone of India - our farmers_ 🇮🇳
 
 ---

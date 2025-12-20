@@ -60,7 +60,9 @@ export const LoginForm: React.FC = () => {
             <h2 className="text-4xl font-bold bg-gradient-to-r from-green-200 via-green-300 to-green-400 bg-clip-text text-transparent mb-2">
               Welcome Back
             </h2>
-            <p className="text-green-100/80 text-lg">Sign in to your agricultural intelligence dashboard</p>
+            <p className="text-green-100/80 text-lg">
+              Sign in to your agricultural intelligence dashboard
+            </p>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-6">
@@ -70,7 +72,7 @@ export const LoginForm: React.FC = () => {
                 type="email"
                 placeholder="Email address"
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                onChange={e => setEmail(e.target.value)}
                 className="w-full pl-12 pr-4 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-green-200/70 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-green-400 focus:bg-white/20 transition-all duration-300"
                 required
               />
@@ -82,7 +84,7 @@ export const LoginForm: React.FC = () => {
                 type={showPassword ? 'text' : 'password'}
                 placeholder="Password"
                 value={password}
-                onChange={(e) => setPassword(e.target.value)}
+                onChange={e => setPassword(e.target.value)}
                 className="w-full pl-12 pr-14 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-green-200/70 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-green-400 focus:bg-white/20 transition-all duration-300"
                 required
               />
@@ -118,7 +120,10 @@ export const LoginForm: React.FC = () => {
           </form>
 
           <div className="mt-6 text-center">
-            <Link to="/forgot-password" className="text-green-300 hover:text-white text-sm transition-colors underline underline-offset-2">
+            <Link
+              to="/forgot-password"
+              className="text-green-300 hover:text-white text-sm transition-colors underline underline-offset-2"
+            >
               Forgot your password?
             </Link>
           </div>
@@ -126,7 +131,10 @@ export const LoginForm: React.FC = () => {
           <div className="mt-8 text-center">
             <div className="text-green-100/80 text-lg">
               Don't have an account?{' '}
-              <Link to="/signup" className="text-green-300 hover:text-white font-bold transition-colors underline underline-offset-2">
+              <Link
+                to="/signup"
+                className="text-green-300 hover:text-white font-bold transition-colors underline underline-offset-2"
+              >
                 Sign up
               </Link>
             </div>

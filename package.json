@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://KGFCH2.github.io/CropAI-India",
+  "homepage": "https://crop-ai-india.vercel.app",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

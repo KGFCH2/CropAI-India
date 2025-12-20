@@ -386,19 +386,19 @@ graph TB
 graph TB
     subgraph "🌐 Frontend (Implemented)"
         UI[📱 React 18.3.1<br/>TypeScript + Tailwind CSS]
-        Router[�️ React Router<br/>Navigation & Routes]
+        Router[🛤️ React Router<br/>Navigation & Routes]
         State[⚡ Context API<br/>State Management]
     end
 
     subgraph "🎨 UI Components (Built)"
-        Auth[� Authentication<br/>Login/Signup Forms]
+        Auth[🔐 Authentication<br/>Login/Signup Forms]
         Dashboard[📊 Dashboard<br/>Main Interface]
-        Cards[� Crop Cards<br/>Data Display]
-        Chat[� Chat UI<br/>Support Interface]
-        Theme[� Theme Toggle<br/>Dark/Light Mode]
+        Cards[📇 Crop Cards<br/>Data Display]
+        Chat[💬 Chat UI<br/>Support Interface]
+        Theme[🌙 Theme Toggle<br/>Dark/Light Mode]
     end
 
-    subgraph "� Data Layer (Static)"
+    subgraph "🗃️ Data Layer (Static)"
         CropDB[🗃️ Crop Database<br/>55+ Varieties Data]
         Regional[🗺️ Regional Data<br/>36 States & UTs]
         Market[💰 Market Information<br/>Price & Demand Data]
@@ -408,7 +408,7 @@ graph TB
     subgraph "🔮 Future Enhancements"
         API[🚪 API Gateway<br/>To Be Implemented]
         ML[🤖 ML Services<br/>AI Predictions]
-        External[� External APIs<br/>Real-time Data]
+        External[🌍 External APIs<br/>Real-time Data]
         Backend[⚙️ Backend Services<br/>Server Infrastructure]
     end
 
@@ -605,14 +605,14 @@ flowchart TD
 
     subgraph "🎯 Overview Section"
         Metrics[📈 Key Performance Metrics<br/>Real-time KPIs]
-        Stats[� Quick Statistics<br/>Summary Cards]
+        Stats[📊 Quick Statistics<br/>Summary Cards]
 
         Metrics --> YieldPred[🌾 Yield Prediction<br/>Expected Harvest Output]
         Metrics --> Revenue[💰 Revenue Forecast<br/>Projected Earnings]
         Metrics --> WeatherStatus[🌡️ Weather Status<br/>Current Conditions]
         Metrics --> RiskAlerts[⚠️ Risk Alerts<br/>Warning Notifications]
 
-        Stats --> ActiveCrops[� Active Crops<br/>Currently Growing]
+        Stats --> ActiveCrops[🌾 Active Crops<br/>Currently Growing]
         Stats --> Locations[📍 Farm Locations<br/>Geographic Coverage]
         Stats --> Season[📅 Current Season<br/>Kharif/Rabi Status]
         Stats --> Trends[💹 Market Trends<br/>Price Movements]
@@ -620,9 +620,9 @@ flowchart TD
 
     subgraph "🤖 AI Intelligence Hub"
         Predictions[🔮 Smart Predictions<br/>ML-Powered Insights]
-        Recommendations[� AI Recommendations<br/>Actionable Advice]
+        Recommendations[💡 AI Recommendations<br/>Actionable Advice]
 
-        Predictions --> CropYield[�📈 Crop Yield Analysis<br/>Production Forecast]
+        Predictions --> CropYield[📈 Crop Yield Analysis<br/>Production Forecast]
         Predictions --> PriceForecast[💰 Price Predictions<br/>Market Value Trends]
         Predictions --> WeatherPattern[🌧️ Weather Patterns<br/>Climate Analysis]
         Predictions --> PestRisk[🐛 Pest Risk Assessment<br/>Disease Detection]
@@ -665,16 +665,16 @@ flowchart TD
 
     subgraph "📱 Support & Communication"
         AIChat[💬 Intelligent Chat<br/>24/7 AI Assistant]
-        Resources[� Knowledge Center<br/>Educational Hub]
+        Resources[📚 Knowledge Center<br/>Educational Hub]
 
-        AIChat --> VoiceCommands[�🗣️ Voice Commands<br/>Hands-free Interaction]
+        AIChat --> VoiceCommands[🗣️ Voice Commands<br/>Hands-free Interaction]
         AIChat --> TextQueries[📝 Text Queries<br/>Written Questions]
         AIChat --> DataRequests[📊 Data Requests<br/>Information Retrieval]
         AIChat --> ExpertAdvice[💡 Expert Advice<br/>Professional Guidance]
 
-        Resources --> BestPractices[� Best Practices<br/>Proven Methods]
+        Resources --> BestPractices[✅ Best Practices<br/>Proven Methods]
         Resources --> VideoTutorials[🎥 Video Tutorials<br/>Visual Learning]
-        Resources --> Checklists[� Checklists<br/>Task Management]
+        Resources --> Checklists[📋 Checklists<br/>Task Management]
         Resources --> UsefulLinks[🔗 Useful Links<br/>External Resources]
     end
 
@@ -738,7 +738,7 @@ flowchart TD
 </td>
 <td align="center">
 💰 <strong>Live Price Feed</strong><br/>
-� <strong>Mandi Integration</strong><br/>
+🏪 <strong>Mandi Integration</strong><br/>
 📊 <strong>Demand Analysis</strong><br/>
 🌍 <strong>Export Markets</strong><br/>
 📈 <strong>Trend Tracking</strong><br/>
@@ -759,7 +759,7 @@ flowchart TD
 </tr>
 </table>
 
-### � **Support & Communication Features**
+### 📱 **Support & Communication Features**
 
 <table>
 <tr>
@@ -780,11 +780,11 @@ flowchart TD
 💡 <strong>Proactive Tips</strong>
 </td>
 <td align="center">
-� <strong>Best Practices Guide</strong><br/>
+✅ <strong>Best Practices Guide</strong><br/>
 🎥 <strong>Video Library</strong><br/>
 📋 <strong>Crop Manuals</strong><br/>
 📊 <strong>Research Papers</strong><br/>
-�🔗 <strong>External Resources</strong><br/>
+🔗 <strong>External Resources</strong><br/>
 📚 <strong>Digital Library</strong><br/>
 🎓 <strong>Training Modules</strong><br/>
 💾 <strong>Downloadable Content</strong>
@@ -841,7 +841,7 @@ flowchart TD
 - **User Profiles** 📋 - Personalized experience
 - **Theme Toggle** 🌙 - Dark/Light mode
 
-#### � **Agricultural Intelligence**
+#### 🤖 **Agricultural Intelligence**
 
 - **Crop Cards** 📇 - Detailed crop information
 - **Yield Data** 📈 - Historical performance metrics
@@ -853,7 +853,7 @@ flowchart TD
 #### 🤖 **AI/ML Integration** (Phase 2)
 
 - **Real-time Yield Predictions** 🎯 - 95% accuracy target
-- **Satellite Imagery Analysis** �️ - Crop monitoring
+- **Satellite Imagery Analysis** 🛰️ - Crop monitoring
 - **Disease Detection** � - Computer vision powered
 - **Smart Recommendations** � - Personalized advice
 
@@ -898,6 +898,7 @@ flowchart TD
 <td align="center">
 ⚡ Vite 5.4.2<br/>
 📊 Recharts 3.1.2<br/>
+🧪 Vitest 1.6.1<br/>
 🔧 ESLint 9.9.1
 </td>
 <td align="center">
@@ -1028,7 +1029,9 @@ CropAI_India/
 │   │   ├── 🌾 CropCard.tsx      # Crop information cards
 │   │   ├── 🏗️ Layout.tsx        # Main layout wrapper
 │   │   ├── 🔒 ProtectedRoute.tsx # Route protection
-│   │   └── 🌙 ThemeToggle.tsx   # Dark/light theme toggle
+│   │   ├── 🌙 ThemeToggle.tsx   # Dark/light theme toggle
+│   │   └── 📁 __tests__/        # Component tests
+│   │       └── 🌾 CropCard.test.tsx
 │   ├── 📁 contexts/             # React context providers
 │   │   ├── 🔐 AuthContext.tsx   # Authentication state
 │   │   └── 🎨 ThemeContext.tsx  # Theme management
@@ -1039,10 +1042,18 @@ CropAI_India/
 │   │   └── 📊 Dashboard.tsx     # Main dashboard
 │   ├── 🎨 App.tsx              # Main application component
 │   ├── 💅 index.css            # Global styles
-│   └── 🚀 main.tsx             # Application entry point
+│   ├── 🚀 main.tsx             # Application entry point
+│   ├── 🔧 setupTests.ts        # Test environment setup
+│   ├── 📊 sentry.ts            # Error tracking configuration
+│   └── 🌐 vite-env.d.ts        # Vite type definitions
+├── 📁 scripts/                 # Build and utility scripts
+│   └── 🔧 generate-sw.js       # Service worker generation
 ├── 📄 package.json             # Dependencies and scripts
 ├── ⚙️ vite.config.ts          # Vite configuration
 ├── 🎨 tailwind.config.js      # Tailwind CSS config
+├── 🔧 tsconfig.json           # TypeScript configuration
+├── 🔧 tsconfig.app.json       # App-specific TypeScript config
+├── 🔧 tsconfig.node.json      # Node-specific TypeScript config
 └── 📖 README.md               # Project documentation
 ```
 
@@ -1106,6 +1117,10 @@ CropAI_India/
 | `npm run build`   | 🏗️ Build for production     |
 | `npm run preview` | 👀 Preview production build |
 | `npm run lint`    | 🔍 Run ESLint               |
+| `npm run typecheck` | 🔍 Run TypeScript check   |
+| `npm run format`  | 🎨 Format code with Prettier|
+| `npm test`        | 🧪 Run tests with Vitest    |
+| `npm run test:ui` | 🖥️ Run tests with UI        |
 
 ---
 
@@ -1202,7 +1217,7 @@ _Empowering Agriculture Through Technology_ 🚀
 
 ## 📊 Project Statistics
 
-- 📅 **Last Updated**: October 2025
+- 📅 **Last Updated**: December 2025
 - 🌾 **Crop Varieties**: 55+
 - 🗺️ **Geographic Coverage**: 36 States & UTs
 - 👨‍🌾 **Active Farmers**: 10,000+

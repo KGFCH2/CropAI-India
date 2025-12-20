@@ -6,48 +6,49 @@ export const ThemeToggle: React.FC = () => {
   const { theme, setTheme } = useTheme();
 
   const themes = [
-    { value: 'light', icon: Sun, label: 'Light' },
-    { value: 'dark', icon: Moon, label: 'Dark' },
-    { value: 'system', icon: Laptop, label: 'Auto' }
+    { value: 'light', icon: Sun, label: 'Light', bg: 'linear-gradient(90deg,#FDE68A,#FB923C)' },
+    { value: 'dark', icon: Moon, label: 'Dark', bg: 'linear-gradient(90deg,#60A5FA,#1E3A8A)' },
+    { value: 'system', icon: Laptop, label: 'Auto', bg: 'linear-gradient(90deg,#A78BFA,#FB7185)' },
   ];
 
-  return (
-    <div className="relative">
-      <div className="flex items-center bg-white/10 backdrop-blur-md rounded-xl p-1 border border-white/20 shadow-lg">
-        {themes.map(({ value, icon: Icon, label }) => (
-          <button
-            key={value}
-            onClick={() => setTheme(value as 'light' | 'dark' | 'system')}
-            className={`
-              relative flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-300 group
-              ${theme === value
-                ? 'bg-gradient-to-r from-blue-500 to-purple-600 text-white shadow-lg scale-105'
-                : 'text-gray-600 dark:text-gray-300 hover:bg-white/20 hover:text-gray-800 dark:hover:text-white'
-              }
-            `}
-            title={`Switch to ${label} mode`}
-          >
-            <Icon
-              className={`
-                w-4 h-4 transition-all duration-300
-                ${theme === value ? 'rotate-0 scale-110' : 'group-hover:scale-110'}
-              `}
-            />
-            <span className={`
-              text-sm font-medium transition-all duration-300
-              ${theme === value ? 'opacity-100' : 'opacity-70 group-hover:opacity-100'}
-            `}>
-              {label}
-            </span>
-          </button>
-        ))}
-      </div>
+  const idx = Math.max(0, themes.findIndex(t => t.value === theme));
+  const percent = 100 / themes.length;
+  const left = `${idx * percent}%`;
+  const sliderBg = themes[idx]?.bg || themes[0].bg;
 
-      {/* Indicator dot */}
-      <div className={`
-        absolute -top-1 -right-1 w-3 h-3 rounded-full transition-all duration-300
-        ${theme === 'light' ? 'bg-yellow-400' : theme === 'dark' ? 'bg-blue-400' : 'bg-green-400'}
-      `} />
+  return (
+    <div className="relative w-[220px] md:w-[260px]">
+      <div className="relative bg-white/10 dark:bg-black/10 rounded-3xl p-1.5 border border-white/10 dark:border-white/6 shadow-lg">
+        {/* Sliding highlight */}
+        <div
+          aria-hidden
+          className="absolute top-1 left-0 h-[42px] rounded-xl transition-all duration-300 shadow-2xl"
+          style={{
+            width: `${percent}%`,
+            left,
+            background: sliderBg,
+            transform: 'translateZ(0)'
+          }}
+        />
+
+        <div className="relative z-10 flex">
+          {themes.map(({ value, icon: Icon, label }) => (
+            <button
+              key={value}
+              onClick={() => setTheme(value as 'light' | 'dark' | 'system')}
+              aria-pressed={theme === value}
+              className={`flex-1 relative px-3 py-2 flex items-center justify-center gap-2 text-sm font-semibold rounded-lg transition-colors duration-300 focus:outline-none ${theme === value
+                  ? 'text-white'
+                  : 'text-gray-300 dark:text-gray-400 hover:text-white'
+                }`}
+              title={`Switch to ${label} mode`}
+            >
+              <Icon className={`w-4 h-4 transition-transform duration-300 ${theme === value ? 'scale-110' : ''}`} />
+              <span className="hidden sm:inline-block text-xs tracking-wide">{label}</span>
+            </button>
+          ))}
+        </div>
+      </div>
     </div>
   );
 };

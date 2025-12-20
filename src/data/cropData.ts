@@ -27,7 +27,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Canal + Tube well'
+    irrigationType: 'Canal + Tube well',
   },
   {
     name: 'Wheat',
@@ -41,7 +41,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Low',
     soilType: 'Alluvial',
-    irrigationType: 'Canal + Tube well'
+    irrigationType: 'Canal + Tube well',
   },
   {
     name: 'Cotton',
@@ -55,7 +55,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Tube well'
+    irrigationType: 'Tube well',
   },
   {
     name: 'Apple',
@@ -69,7 +69,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Mountain',
-    irrigationType: 'Sprinkler'
+    irrigationType: 'Sprinkler',
   },
   {
     name: 'Saffron',
@@ -83,7 +83,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Karewa',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Medicinal Plants',
@@ -97,7 +97,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Hill',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
 
   // Central India - Uttar Pradesh, Madhya Pradesh, Chhattisgarh
@@ -113,7 +113,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Low',
     soilType: 'Alluvial',
-    irrigationType: 'Tube well'
+    irrigationType: 'Tube well',
   },
   {
     name: 'Sugarcane',
@@ -127,7 +127,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'Medium',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Drip + Sprinkler'
+    irrigationType: 'Drip + Sprinkler',
   },
   {
     name: 'Soybean',
@@ -141,7 +141,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'Medium',
     weatherRisk: 'High',
     soilType: 'Black',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Wheat',
@@ -155,7 +155,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Low',
     soilType: 'Black',
-    irrigationType: 'Well + Canal'
+    irrigationType: 'Well + Canal',
   },
   {
     name: 'Rice',
@@ -169,7 +169,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Red',
-    irrigationType: 'Rain fed + Canal'
+    irrigationType: 'Rain fed + Canal',
   },
 
   // West India - Rajasthan, Gujarat, Maharashtra, Goa
@@ -185,7 +185,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Sandy Loam',
-    irrigationType: 'Rain fed + Well'
+    irrigationType: 'Rain fed + Well',
   },
   {
     name: 'Mustard',
@@ -199,7 +199,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'Medium',
     weatherRisk: 'Low',
     soilType: 'Sandy Loam',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Cotton',
@@ -213,7 +213,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Black Cotton',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Groundnut',
@@ -227,7 +227,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Sandy',
-    irrigationType: 'Drip + Rain'
+    irrigationType: 'Drip + Rain',
   },
   {
     name: 'Sugarcane',
@@ -241,7 +241,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'Medium',
     weatherRisk: 'High',
     soilType: 'Black',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Onion',
@@ -255,7 +255,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Black',
-    irrigationType: 'Drip + Sprinkler'
+    irrigationType: 'Drip + Sprinkler',
   },
   {
     name: 'Grapes',
@@ -269,7 +269,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Black',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Cashew',
@@ -283,7 +283,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Laterite',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
 
   // East India - West Bengal, Bihar, Jharkhand, Odisha
@@ -299,7 +299,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Alluvial',
-    irrigationType: 'Canal + Rain'
+    irrigationType: 'Canal + Rain',
   },
   {
     name: 'Potato',
@@ -313,7 +313,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Tube well'
+    irrigationType: 'Tube well',
   },
   {
     name: 'Jute',
@@ -327,7 +327,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'Medium',
     weatherRisk: 'High',
     soilType: 'Alluvial',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Maize',
@@ -341,7 +341,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Rain + Tube well'
+    irrigationType: 'Rain + Tube well',
   },
   {
     name: 'Wheat',
@@ -355,7 +355,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Low',
     soilType: 'Alluvial',
-    irrigationType: 'Tube well'
+    irrigationType: 'Tube well',
   },
   {
     name: 'Lac',
@@ -369,7 +369,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Red',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Rice',
@@ -383,7 +383,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Red + Alluvial',
-    irrigationType: 'Canal + Rain'
+    irrigationType: 'Canal + Rain',
   },
 
   // South India - Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Kerala
@@ -399,7 +399,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Red Laterite',
-    irrigationType: 'Sprinkler'
+    irrigationType: 'Sprinkler',
   },
   {
     name: 'Tomato',
@@ -413,7 +413,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Red',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Ragi (Finger Millet)',
@@ -427,7 +427,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Low',
     soilType: 'Red',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Banana',
@@ -441,7 +441,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Cotton',
@@ -455,7 +455,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Black',
-    irrigationType: 'Well + Rain'
+    irrigationType: 'Well + Rain',
   },
   {
     name: 'Chili',
@@ -469,7 +469,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Red Sandy',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Mango',
@@ -483,7 +483,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Red',
-    irrigationType: 'Drip + Well'
+    irrigationType: 'Drip + Well',
   },
   {
     name: 'Turmeric',
@@ -497,7 +497,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Red',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Cotton',
@@ -511,7 +511,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Black',
-    irrigationType: 'Drip + Bore well'
+    irrigationType: 'Drip + Bore well',
   },
   {
     name: 'Coconut',
@@ -525,7 +525,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Coastal Sandy',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Cardamom',
@@ -539,7 +539,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Forest',
-    irrigationType: 'Sprinkler'
+    irrigationType: 'Sprinkler',
   },
   {
     name: 'Black Pepper',
@@ -553,7 +553,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Laterite',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Tea',
@@ -567,7 +567,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Acidic Hill',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
 
   // Northeast India - Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Tripura, Sikkim
@@ -583,7 +583,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Acidic',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Rice',
@@ -597,7 +597,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Alluvial',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Large Cardamom',
@@ -611,7 +611,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Mountain',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Orange',
@@ -625,7 +625,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Hill',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Pineapple',
@@ -639,7 +639,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Red Hill',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Ginger',
@@ -653,7 +653,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Hill',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Bamboo',
@@ -667,7 +667,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'Medium',
     weatherRisk: 'Low',
     soilType: 'Hill',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Kiwi',
@@ -681,7 +681,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Mountain',
-    irrigationType: 'Sprinkler'
+    irrigationType: 'Sprinkler',
   },
   {
     name: 'Black Sesame',
@@ -695,7 +695,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Hill',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
 
   // Union Territories
@@ -711,7 +711,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Drip + Sprinkler'
+    irrigationType: 'Drip + Sprinkler',
   },
   {
     name: 'Flowers',
@@ -725,7 +725,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Low',
     soilType: 'Alluvial',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Coconut',
@@ -739,7 +739,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'High',
     soilType: 'Coral Sand',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Rice',
@@ -753,7 +753,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Alluvial',
-    irrigationType: 'Canal + Well'
+    irrigationType: 'Canal + Well',
   },
   {
     name: 'Coconut',
@@ -767,7 +767,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Coastal',
-    irrigationType: 'Rain fed'
+    irrigationType: 'Rain fed',
   },
   {
     name: 'Arecanut',
@@ -781,7 +781,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Red',
-    irrigationType: 'Well'
+    irrigationType: 'Well',
   },
   {
     name: 'Mango',
@@ -795,7 +795,7 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'High',
     weatherRisk: 'Medium',
     soilType: 'Coastal',
-    irrigationType: 'Drip'
+    irrigationType: 'Drip',
   },
   {
     name: 'Barley',
@@ -809,14 +809,12 @@ export const cropYieldData: CropData[] = [
     marketDemand: 'Low',
     weatherRisk: 'High',
     soilType: 'Mountain Desert',
-    irrigationType: 'Glacier water'
-  }
+    irrigationType: 'Glacier water',
+  },
 ];
 
 export const getTopPerformingCrops = (limit: number = 5): CropData[] => {
-  return cropYieldData
-    .sort((a, b) => b.change - a.change)
-    .slice(0, limit);
+  return cropYieldData.sort((a, b) => b.change - a.change).slice(0, limit);
 };
 
 export const getCropsByState = (state: string): CropData[] => {
@@ -848,7 +846,7 @@ export const getProfitAnalysis = (crop: CropData) => {
     revenue,
     profit,
     profitMargin,
-    status: profit > 0 ? 'Profitable' : 'Loss-making'
+    status: profit > 0 ? 'Profitable' : 'Loss-making',
   };
 };
 
@@ -857,7 +855,7 @@ export const getMarketTrends = () => {
     highDemandCrops: cropYieldData.filter(crop => crop.marketDemand === 'High').length,
     mediumDemandCrops: cropYieldData.filter(crop => crop.marketDemand === 'Medium').length,
     lowDemandCrops: cropYieldData.filter(crop => crop.marketDemand === 'Low').length,
-    avgPrice: cropYieldData.reduce((sum, crop) => sum + crop.price, 0) / cropYieldData.length
+    avgPrice: cropYieldData.reduce((sum, crop) => sum + crop.price, 0) / cropYieldData.length,
   };
 };
 
@@ -871,7 +869,7 @@ export const getWeatherImpactAnalysis = () => {
     mediumRiskCount: mediumRisk.length,
     lowRiskCount: lowRisk.length,
     highRiskArea: highRisk.reduce((sum, crop) => sum + crop.area, 0),
-    weatherSensitiveCrops: highRisk.map(crop => crop.name)
+    weatherSensitiveCrops: highRisk.map(crop => crop.name),
   };
 };
 
@@ -879,29 +877,29 @@ export const getWeatherImpactAnalysis = () => {
 export const getCurrentChallenges = () => {
   return [
     {
-      challenge: "Climate Change Impact",
-      description: "Irregular monsoons affecting Kharif crops, especially rice and cotton",
-      affectedCrops: ["Rice (Non-Basmati)", "Cotton", "Soybean"],
-      severity: "High"
+      challenge: 'Climate Change Impact',
+      description: 'Irregular monsoons affecting Kharif crops, especially rice and cotton',
+      affectedCrops: ['Rice (Non-Basmati)', 'Cotton', 'Soybean'],
+      severity: 'High',
     },
     {
-      challenge: "Water Scarcity",
-      description: "Declining groundwater levels affecting irrigation-dependent crops",
-      affectedCrops: ["Sugarcane", "Rice (Basmati)", "Wheat"],
-      severity: "Medium"
+      challenge: 'Water Scarcity',
+      description: 'Declining groundwater levels affecting irrigation-dependent crops',
+      affectedCrops: ['Sugarcane', 'Rice (Basmati)', 'Wheat'],
+      severity: 'Medium',
     },
     {
-      challenge: "Pest Management",
-      description: "Increased pest attacks due to changing weather patterns",
-      affectedCrops: ["Cotton", "Chili", "Tomato"],
-      severity: "Medium"
+      challenge: 'Pest Management',
+      description: 'Increased pest attacks due to changing weather patterns',
+      affectedCrops: ['Cotton', 'Chili', 'Tomato'],
+      severity: 'Medium',
     },
     {
-      challenge: "Market Volatility",
-      description: "Price fluctuations affecting farmer income",
-      affectedCrops: ["Onion", "Potato", "Tomato"],
-      severity: "High"
-    }
+      challenge: 'Market Volatility',
+      description: 'Price fluctuations affecting farmer income',
+      affectedCrops: ['Onion', 'Potato', 'Tomato'],
+      severity: 'High',
+    },
   ];
 };
 
@@ -909,55 +907,55 @@ export const getCurrentChallenges = () => {
 export const getRegionalSpecialization = () => {
   return {
     // North India
-    "Punjab": ["Rice (Basmati)", "Wheat"],
-    "Haryana": ["Cotton", "Wheat", "Rice"],
-    "Himachal Pradesh": ["Apple", "Stone fruits", "Vegetables"],
-    "Jammu & Kashmir": ["Saffron", "Apple", "Walnuts"],
-    "Uttarakhand": ["Medicinal Plants", "Basmati Rice", "Wheat"],
-    "Delhi": ["Vegetables", "Flowers"],
-    "Chandigarh": ["Flowers", "Vegetables"],
+    Punjab: ['Rice (Basmati)', 'Wheat'],
+    Haryana: ['Cotton', 'Wheat', 'Rice'],
+    'Himachal Pradesh': ['Apple', 'Stone fruits', 'Vegetables'],
+    'Jammu & Kashmir': ['Saffron', 'Apple', 'Walnuts'],
+    Uttarakhand: ['Medicinal Plants', 'Basmati Rice', 'Wheat'],
+    Delhi: ['Vegetables', 'Flowers'],
+    Chandigarh: ['Flowers', 'Vegetables'],
 
     // Central India
-    "Uttar Pradesh": ["Wheat", "Sugarcane", "Rice"],
-    "Madhya Pradesh": ["Soybean", "Wheat", "Pulses"],
-    "Chhattisgarh": ["Rice", "Pulses", "Oilseeds"],
+    'Uttar Pradesh': ['Wheat', 'Sugarcane', 'Rice'],
+    'Madhya Pradesh': ['Soybean', 'Wheat', 'Pulses'],
+    Chhattisgarh: ['Rice', 'Pulses', 'Oilseeds'],
 
     // West India
-    "Rajasthan": ["Pulses (Chana)", "Mustard", "Barley"],
-    "Gujarat": ["Cotton", "Groundnut", "Cumin"],
-    "Maharashtra": ["Sugarcane", "Onion", "Grapes", "Cotton"],
-    "Goa": ["Cashew", "Rice", "Coconut"],
+    Rajasthan: ['Pulses (Chana)', 'Mustard', 'Barley'],
+    Gujarat: ['Cotton', 'Groundnut', 'Cumin'],
+    Maharashtra: ['Sugarcane', 'Onion', 'Grapes', 'Cotton'],
+    Goa: ['Cashew', 'Rice', 'Coconut'],
 
     // East India
-    "West Bengal": ["Rice (Non-Basmati)", "Potato", "Jute"],
-    "Bihar": ["Maize", "Wheat", "Rice"],
-    "Jharkhand": ["Lac", "Rice", "Pulses"],
-    "Odisha": ["Rice", "Pulses", "Oilseeds"],
+    'West Bengal': ['Rice (Non-Basmati)', 'Potato', 'Jute'],
+    Bihar: ['Maize', 'Wheat', 'Rice'],
+    Jharkhand: ['Lac', 'Rice', 'Pulses'],
+    Odisha: ['Rice', 'Pulses', 'Oilseeds'],
 
     // South India
-    "Karnataka": ["Coffee (Arabica)", "Tomato", "Ragi (Finger Millet)"],
-    "Tamil Nadu": ["Banana", "Cotton", "Rice"],
-    "Andhra Pradesh": ["Chili", "Mango", "Cotton"],
-    "Telangana": ["Turmeric", "Cotton", "Rice"],
-    "Kerala": ["Coconut", "Cardamom", "Black Pepper", "Tea"],
+    Karnataka: ['Coffee (Arabica)', 'Tomato', 'Ragi (Finger Millet)'],
+    'Tamil Nadu': ['Banana', 'Cotton', 'Rice'],
+    'Andhra Pradesh': ['Chili', 'Mango', 'Cotton'],
+    Telangana: ['Turmeric', 'Cotton', 'Rice'],
+    Kerala: ['Coconut', 'Cardamom', 'Black Pepper', 'Tea'],
 
     // Northeast India
-    "Assam": ["Tea", "Rice"],
-    "Arunachal Pradesh": ["Kiwi", "Orange", "Rice"],
-    "Manipur": ["Black Sesame", "Rice", "Vegetables"],
-    "Meghalaya": ["Ginger", "Turmeric", "Orange"],
-    "Mizoram": ["Bamboo", "Rice", "Vegetables"],
-    "Nagaland": ["Orange", "Rice", "Vegetables"],
-    "Tripura": ["Pineapple", "Rice", "Tea"],
-    "Sikkim": ["Large Cardamom", "Ginger", "Orange"],
+    Assam: ['Tea', 'Rice'],
+    'Arunachal Pradesh': ['Kiwi', 'Orange', 'Rice'],
+    Manipur: ['Black Sesame', 'Rice', 'Vegetables'],
+    Meghalaya: ['Ginger', 'Turmeric', 'Orange'],
+    Mizoram: ['Bamboo', 'Rice', 'Vegetables'],
+    Nagaland: ['Orange', 'Rice', 'Vegetables'],
+    Tripura: ['Pineapple', 'Rice', 'Tea'],
+    Sikkim: ['Large Cardamom', 'Ginger', 'Orange'],
 
     // Union Territories
-    "Lakshadweep": ["Coconut", "Fish"],
-    "Puducherry": ["Rice", "Sugarcane", "Cotton"],
-    "Andaman & Nicobar": ["Coconut", "Rice", "Spices"],
-    "Dadra & Nagar Haveli": ["Arecanut", "Rice", "Mango"],
-    "Daman & Diu": ["Mango", "Coconut", "Rice"],
-    "Ladakh": ["Barley", "Apricot", "Vegetables"]
+    Lakshadweep: ['Coconut', 'Fish'],
+    Puducherry: ['Rice', 'Sugarcane', 'Cotton'],
+    'Andaman & Nicobar': ['Coconut', 'Rice', 'Spices'],
+    'Dadra & Nagar Haveli': ['Arecanut', 'Rice', 'Mango'],
+    'Daman & Diu': ['Mango', 'Coconut', 'Rice'],
+    Ladakh: ['Barley', 'Apricot', 'Vegetables'],
   };
 };
 
@@ -968,37 +966,37 @@ export const getFutureTrends = () => {
   return {
     productionTrends: years.map((year, index) => ({
       year,
-      totalProduction: 315 + (index * 8.5), // Million tonnes, 2.7% annual growth
-      organicProduction: 12 + (index * 2.1), // Million tonnes, 17.5% annual growth
-      averageYield: 2850 + (index * 45), // kg/hectare, 1.6% annual growth
-      irrigatedArea: 68.4 + (index * 1.2), // Million hectares, 1.8% annual growth
+      totalProduction: 315 + index * 8.5, // Million tonnes, 2.7% annual growth
+      organicProduction: 12 + index * 2.1, // Million tonnes, 17.5% annual growth
+      averageYield: 2850 + index * 45, // kg/hectare, 1.6% annual growth
+      irrigatedArea: 68.4 + index * 1.2, // Million hectares, 1.8% annual growth
     })),
 
     priceTrends: years.map((year, index) => ({
       year,
-      averagePrice: 2500 + (index * 125), // INR per quintal, 5% annual inflation
-      exportValue: 42.5 + (index * 3.2), // Billion USD, 7.5% annual growth
-      domesticMarket: 385 + (index * 18.5), // Billion USD, 4.8% annual growth
-      processingIndustry: 89 + (index * 6.8), // Billion USD, 7.6% annual growth
+      averagePrice: 2500 + index * 125, // INR per quintal, 5% annual inflation
+      exportValue: 42.5 + index * 3.2, // Billion USD, 7.5% annual growth
+      domesticMarket: 385 + index * 18.5, // Billion USD, 4.8% annual growth
+      processingIndustry: 89 + index * 6.8, // Billion USD, 7.6% annual growth
     })),
 
     technologyAdoption: years.map((year, index) => ({
       year,
-      precisionFarming: 8 + (index * 4.5), // Percentage adoption
-      droneUsage: 3 + (index * 2.8), // Percentage adoption
-      smartIrrigation: 15 + (index * 6.2), // Percentage adoption
-      soilTesting: 35 + (index * 4.1), // Percentage adoption
-      digitalPlatforms: 22 + (index * 7.3), // Percentage adoption
+      precisionFarming: 8 + index * 4.5, // Percentage adoption
+      droneUsage: 3 + index * 2.8, // Percentage adoption
+      smartIrrigation: 15 + index * 6.2, // Percentage adoption
+      soilTesting: 35 + index * 4.1, // Percentage adoption
+      digitalPlatforms: 22 + index * 7.3, // Percentage adoption
     })),
 
     sustainabilityMetrics: years.map((year, index) => ({
       year,
-      carbonFootprint: 100 - (index * 3.5), // Index (2024 = 100)
-      waterEfficiency: 100 + (index * 4.2), // Index (2024 = 100)
-      soilHealth: 100 + (index * 2.8), // Index (2024 = 100)
-      biodiversity: 100 + (index * 1.9), // Index (2024 = 100)
-      renewableEnergy: 12 + (index * 8.5), // Percentage adoption
-    }))
+      carbonFootprint: 100 - index * 3.5, // Index (2024 = 100)
+      waterEfficiency: 100 + index * 4.2, // Index (2024 = 100)
+      soilHealth: 100 + index * 2.8, // Index (2024 = 100)
+      biodiversity: 100 + index * 1.9, // Index (2024 = 100)
+      renewableEnergy: 12 + index * 8.5, // Percentage adoption
+    })),
   };
 };
 
@@ -1013,7 +1011,11 @@ export const getMarketPredictions = () => {
     ],
 
     exportOpportunities: [
-      { crop: 'Basmati Rice', targetMarkets: ['UAE', 'Saudi Arabia', 'Iran'], growth: '+12% annually' },
+      {
+        crop: 'Basmati Rice',
+        targetMarkets: ['UAE', 'Saudi Arabia', 'Iran'],
+        growth: '+12% annually',
+      },
       { crop: 'Tea', targetMarkets: ['Russia', 'USA', 'Germany'], growth: '+8% annually' },
       { crop: 'Spices', targetMarkets: ['USA', 'China', 'Germany'], growth: '+15% annually' },
       { crop: 'Cashew', targetMarkets: ['USA', 'Germany', 'Japan'], growth: '+10% annually' },
@@ -1024,7 +1026,7 @@ export const getMarketPredictions = () => {
       { factor: 'Water Scarcity', impact: 'High', mitigation: 'Efficient irrigation systems' },
       { factor: 'Market Volatility', impact: 'Medium', mitigation: 'Contract farming' },
       { factor: 'Labor Shortage', impact: 'Medium', mitigation: 'Mechanization' },
-    ]
+    ],
   };
 };
 
@@ -1042,7 +1044,7 @@ export const getTopPerformingStates = () => {
   return Object.entries(statePerformance)
     .map(([state, data]) => ({
       state,
-      avgYield: data.totalYield / data.count
+      avgYield: data.totalYield / data.count,
     }))
     .sort((a, b) => b.avgYield - a.avgYield)
     .slice(0, 10);

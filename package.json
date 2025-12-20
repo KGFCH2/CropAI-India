@@ -14,9 +14,7 @@
     "test": "vitest",
     "test:ui": "vitest --ui",
     "generate-sw": "node scripts/generate-sw.js",
-    "postbuild": "npm run generate-sw",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "postbuild": "npm run generate-sw"
   },
   "dependencies": {
     "date-fns": "^4.1.0",

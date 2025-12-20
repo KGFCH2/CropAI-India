@@ -1,5 +1,14 @@
 import React from 'react';
-import { ArrowRight, TrendingUp, Brain, Zap, Shield, HelpCircle, CheckCircle, PlayCircle } from 'lucide-react';
+import {
+  ArrowRight,
+  TrendingUp,
+  Brain,
+  Zap,
+  Shield,
+  HelpCircle,
+  CheckCircle,
+  PlayCircle,
+} from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 import { CropCard } from '../components/CropCard';
@@ -13,58 +22,86 @@ export const HomePage: React.FC = () => {
     {
       icon: Brain,
       title: 'AI-Powered Crop Intelligence',
-      description: 'Advanced machine learning analyzes satellite imagery, IoT sensors, and weather data to predict yields with 95% accuracy across 25+ crop varieties.',
-      benefits: ['95% accuracy predictions', 'Multi-source data integration', '25+ crop varieties supported', 'Real-time monitoring']
+      description:
+        'Advanced machine learning analyzes satellite imagery, IoT sensors, and weather data to predict yields with 95% accuracy across 25+ crop varieties.',
+      benefits: [
+        '95% accuracy predictions',
+        'Multi-source data integration',
+        '25+ crop varieties supported',
+        'Real-time monitoring',
+      ],
     },
     {
       icon: TrendingUp,
       title: 'Market Price Optimization',
-      description: 'Real-time market analysis and price forecasting help farmers maximize profits with optimal timing for crop sales and procurement.',
-      benefits: ['Real-time price tracking', 'Demand forecasting', 'Optimal timing alerts', 'Profit maximization']
+      description:
+        'Real-time market analysis and price forecasting help farmers maximize profits with optimal timing for crop sales and procurement.',
+      benefits: [
+        'Real-time price tracking',
+        'Demand forecasting',
+        'Optimal timing alerts',
+        'Profit maximization',
+      ],
     },
     {
       icon: Zap,
       title: 'Climate-Smart Agriculture',
-      description: 'Adaptive farming strategies for irregular monsoons, extreme weather events, and climate change impacts on Indian agriculture.',
-      benefits: ['Weather risk assessment', 'Climate adaptation strategies', 'Drought-resistant varieties', 'Monsoon predictions']
+      description:
+        'Adaptive farming strategies for irregular monsoons, extreme weather events, and climate change impacts on Indian agriculture.',
+      benefits: [
+        'Weather risk assessment',
+        'Climate adaptation strategies',
+        'Drought-resistant varieties',
+        'Monsoon predictions',
+      ],
     },
     {
       icon: Shield,
       title: 'Integrated Risk Management',
-      description: 'Early warning systems for pest outbreaks, disease detection, and weather risks with AI-driven preventive measures and insurance guidance.',
-      benefits: ['Early warning systems', 'Pest & disease detection', 'Insurance guidance', 'Preventive measures']
-    }
+      description:
+        'Early warning systems for pest outbreaks, disease detection, and weather risks with AI-driven preventive measures and insurance guidance.',
+      benefits: [
+        'Early warning systems',
+        'Pest & disease detection',
+        'Insurance guidance',
+        'Preventive measures',
+      ],
+    },
   ];
 
   const steps = [
     {
       number: '01',
       title: 'Explore the Dashboard',
-      description: 'Start by exploring our comprehensive dashboard with real-time crop data from all 28 states and 8 UTs of India.',
+      description:
+        'Start by exploring our comprehensive dashboard with real-time crop data from all 28 states and 8 UTs of India.',
       action: 'View Dashboard',
-      link: '/dashboard'
+      link: '/dashboard',
     },
     {
       number: '02',
       title: 'Filter Your Data',
-      description: 'Use our smart filters to find crops by state, season, or search for specific varieties that match your farming goals.',
+      description:
+        'Use our smart filters to find crops by state, season, or search for specific varieties that match your farming goals.',
       action: 'Try Filters',
-      link: '/dashboard'
+      link: '/dashboard',
     },
     {
       number: '03',
       title: 'Analyze Trends',
-      description: 'Dive into future trends up to 2030, market analysis, and AI-powered insights for strategic planning.',
+      description:
+        'Dive into future trends up to 2030, market analysis, and AI-powered insights for strategic planning.',
       action: 'View Trends',
-      link: '/dashboard'
+      link: '/dashboard',
     },
     {
       number: '04',
       title: 'Get AI Support',
-      description: 'Chat with our AI assistant for personalized recommendations, market insights, and farming best practices.',
+      description:
+        'Chat with our AI assistant for personalized recommendations, market insights, and farming best practices.',
       action: 'Chat Now',
-      link: '/dashboard'
-    }
+      link: '/dashboard',
+    },
   ];
 
   return (
@@ -82,14 +119,12 @@ export const HomePage: React.FC = () => {
                 </div>
                 <h1 className="text-5xl lg:text-6xl font-bold text-gray-800 dark:text-white leading-tight">
                   AI-Powered
-                  <span className="block text-green-500">
-                    Agricultural
-                  </span>
+                  <span className="block text-green-500">Agricultural</span>
                   Intelligence
                 </h1>
                 <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
-                  Make data-driven farming decisions with comprehensive insights covering all Indian states,
-                  future trends to 2030, and real-time market intelligence.
+                  Make data-driven farming decisions with comprehensive insights covering all Indian
+                  states, future trends to 2030, and real-time market intelligence.
                 </p>
               </div>
 
@@ -152,7 +187,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* How It Works Section */}
-      <section className="py-20 px-4 bg-gray-50 dark:bg-gray-800">
+      <section className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-800 dark:text-white mb-4">
@@ -221,10 +256,7 @@ export const HomePage: React.FC = () => {
             {features.map((feature, index) => {
               const Icon = feature.icon;
               return (
-                <div
-                  key={index}
-                  className="card-flip group"
-                >
+                <div key={index} className="card-flip group">
                   <div className="card-flip-inner relative h-80">
                     <div className="card-flip-front glass-effect rounded-lg p-6 shadow-lg">
                       <div className="text-center space-y-4">
@@ -313,8 +345,8 @@ export const HomePage: React.FC = () => {
               Ready to Transform Your Farming?
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 mb-8">
-              Join thousands of farmers who are already using AI to maximize their yields and profits.
-              Get started with our comprehensive agricultural intelligence platform today.
+              Join thousands of farmers who are already using AI to maximize their yields and
+              profits. Get started with our comprehensive agricultural intelligence platform today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               {!user && (

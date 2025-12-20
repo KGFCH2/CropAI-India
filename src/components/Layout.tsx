@@ -20,43 +20,42 @@ export const Layout: React.FC = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-green-50 to-blue-50 dark:from-gray-900 dark:to-gray-800 transition-colors duration-300">
+    <div className="min-h-screen transition-colors duration-300">
       {/* Indian Flag Themed User Info Section */}
       {user && (
-        <div className="sticky top-0 z-50 bg-gradient-to-r from-orange-500 via-white to-green-500 border-b-2 border-saffron-400 shadow-lg">
+        <div className="sticky top-0 z-50 bg-gradient-to-r from-orange-500 via-white to-green-500 border-b-2 border-orange-400 shadow-lg backdrop-blur-md">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between h-16">
               {/* Left side - Branding */}
               <div className="flex items-center space-x-4">
                 <div className="flex items-center space-x-3">
-                  <div className="w-10 h-10 bg-gradient-to-r from-green-400 to-green-500 rounded-full flex items-center justify-center">
+                  <div className="w-10 h-10 bg-gradient-to-r from-green-400 to-green-500 rounded-full flex items-center justify-center shadow-lg">
                     <Leaf className="w-6 h-6 text-black" />
                   </div>
                   <div>
                     <h1 className="text-lg font-bold relative">
-                      <span className="bg-gradient-to-r from-green-700 via-blue-800 to-green-700 bg-clip-text text-transparent drop-shadow-sm">
+                      <span className="bg-gradient-to-r from-green-700 via-blue-800 to-green-700 dark:from-green-400 dark:via-blue-400 dark:to-green-400 bg-clip-text text-transparent drop-shadow-sm">
                         CropAI India
                       </span>
                     </h1>
-                    <p className="text-xs text-black-600">Agricultural Intelligence</p>
+                    <p className="text-xs text-black-600 dark:text-gray-400">Agricultural Intelligence</p>
                   </div>
                 </div>
               </div>
 
               {/* Center - User Welcome */}
-              <div className="hidden md:flex items-center space-x-4 bg-black/20 backdrop-blur-sm rounded-xl px-6 py-2 border border-black/30">
+              <div className="hidden md:flex items-center space-x-4 bg-black/10 dark:bg-white/5 backdrop-blur-sm rounded-xl px-6 py-2 border border-black/20 dark:border-white/10">
                 <div className="flex items-center space-x-3">
                   <Avatar
                     gender={localStorage.getItem('userGender') || 'male'}
                     size="md"
-                    className="ring-2 ring-white/50 shadow-lg"
+                    className="ring-2 ring-white/50 dark:ring-green-500/30 shadow-lg"
                   />
                   <div className="text-center">
-                    <p className="text-sm font-semibold text-black-800">
-                      Welcome, {user.name}
-                    </p>
-                    <p className="text-xs text-black-600 font-medium">
-                      {localStorage.getItem('userGender') === 'female' ? 'Farmer' : 'Farmer'} | Dashboard Access
+                    <p className="text-sm font-semibold text-gray-800 dark:text-white">Welcome, {user.name}</p>
+                    <p className="text-xs text-gray-600 dark:text-gray-400 font-medium">
+                      {localStorage.getItem('userGender') === 'female' ? 'Farmer' : 'Farmer'} |
+                      Dashboard Access
                     </p>
                   </div>
                 </div>
@@ -64,24 +63,19 @@ export const Layout: React.FC = () => {
 
               {/* Right side - Actions */}
               <div className="flex items-center space-x-3">
-                <div className="hidden sm:flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-lg px-3 py-2">
+                <div className="hidden sm:flex items-center space-x-2 bg-white/20 dark:bg-black/20 backdrop-blur-sm rounded-lg px-3 py-2">
                   <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
-                  <span className="text-xs font-medium text-gray-700">Live Data</span>
+                  <span className="text-xs font-medium text-black">Live Data</span>
                 </div>
 
                 {/* Gender Toggle */}
-                <div className="hidden md:flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-lg px-3 py-2">
-                  <button
-                    onClick={() => {
-                      const newGender = localStorage.getItem('userGender') === 'male' ? 'female' : 'male';
-                      localStorage.setItem('userGender', newGender);
-                      window.location.reload();
-                    }}
-                    className="text-xs font-medium text-gray-700 hover:text-gray-900 transition-colors"
-                    title="Toggle Avatar Gender"
+                <div className="hidden md:flex items-center space-x-2 bg-white/20 dark:bg-black/20 backdrop-blur-sm rounded-lg px-3 py-2">
+                  <span
+                    className="text-xs font-medium text-black dark:text-white cursor-default"
+                    title="Avatar Gender (not editable)"
                   >
                     👤 {localStorage.getItem('userGender') === 'female' ? 'Female' : 'Male'}
-                  </button>
+                  </span>
                 </div>
 
                 <button
@@ -115,21 +109,24 @@ export const Layout: React.FC = () => {
         </div>
       )}
 
-      {/* Main Navigation */}
-      <nav className="glass-effect border-b border-white/20 dark:border-gray-700/20 sticky top-0 z-40 backdrop-blur-xl bg-gradient-to-r from-saffron-500/5 to-green-500/10">
+      <nav className={`glass-effect border-b border-white/20 dark:border-gray-700/30 sticky ${user ? 'top-16' : 'top-0'} z-40 backdrop-blur-xl bg-gradient-to-r from-orange-500 via-white to-green-500 shadow-xl`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-8">
-              <Link to="/" className="flex items-center space-x-2 text-green-500 dark:text-green-400 hover:text-green-600 transition-colors duration-300">
+              <Link
+                to="/"
+                className="flex items-center space-x-2 text-green-600 dark:text-green-400 hover:text-green-700 dark:hover:text-green-300 transition-colors duration-300"
+              >
                 <Leaf className="w-8 h-8 drop-shadow-lg" />
-                <span className="text-xl font-bold relative">
-                  <span className="bg-gradient-to-r from-green-400 via-green-500 to-green-600 bg-clip-text text-transparent drop-shadow-sm">CropAI</span>
-                  <span className="absolute inset-0 bg-gradient-to-r from-green-400/20 via-green-500/20 to-green-600/20 blur-sm"></span>
+                <span className="text-xl font-bold">
+                  <span className="bg-gradient-to-r from-green-500 via-green-600 to-green-700 dark:from-green-400 dark:via-green-500 dark:to-green-600 bg-clip-text text-transparent drop-shadow-sm">
+                    CropAI
+                  </span>
                 </span>
               </Link>
 
               <div className="hidden md:flex space-x-4">
-                {navigation.map((item) => {
+                {navigation.map(item => {
                   const Icon = item.icon;
                   return (
                     <Link
@@ -137,12 +134,12 @@ export const Layout: React.FC = () => {
                       to={item.href}
                       onClick={item.onClick}
                       className={`px-4 py-2 rounded-lg transition-all duration-300 flex items-center space-x-2 glow-effect backdrop-blur-sm ${isActive(item.href)
-                        ? 'bg-gradient-to-r from-saffron-500 to-green-500 text-white glow-active shadow-lg'
-                        : 'text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-saffron-100/20 hover:to-green-100/20 dark:hover:from-saffron-900/20 dark:hover:to-green-900/20'
+                        ? 'bg-gradient-to-r from-orange-500 to-green-600 text-white glow-active shadow-lg scale-105'
+                        : 'text-black dark:text-gray-200 hover:bg-green-500/10 dark:hover:bg-green-500/20 hover:text-green-700 dark:hover:text-green-400'
                         }`}
                     >
                       <Icon className="w-4 h-4" />
-                      <span>{item.name}</span>
+                      <span className="font-medium">{item.name}</span>
                     </Link>
                   );
                 })}
@@ -152,13 +149,14 @@ export const Layout: React.FC = () => {
             <div className="flex items-center space-x-4">
               <ThemeToggle />
               {!user && (
-                <div className="text-sm text-gray-700 dark:text-gray-300">
+                <div className="text-sm text-black dark:text-gray-300">
                   Please sign in to access dashboard
                 </div>
               )}
             </div>
           </div>
         </div>
+
       </nav>
 
       <main className="flex-1">

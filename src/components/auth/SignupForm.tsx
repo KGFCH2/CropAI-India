@@ -9,7 +9,7 @@ export const SignupForm: React.FC = () => {
     email: '',
     password: '',
     confirmPassword: '',
-    gender: ''
+    gender: '',
   });
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
@@ -73,7 +73,9 @@ export const SignupForm: React.FC = () => {
             <h2 className="text-4xl font-bold bg-gradient-to-r from-green-300 via-green-400 to-green-500 bg-clip-text text-transparent mb-2">
               Join CropAI
             </h2>
-            <p className="text-green-100/80 text-lg">Create your account and unlock the future of agriculture</p>
+            <p className="text-green-100/80 text-lg">
+              Create your account and unlock the future of agriculture
+            </p>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-6">
@@ -83,7 +85,7 @@ export const SignupForm: React.FC = () => {
                 type="text"
                 placeholder="Full name"
                 value={formData.name}
-                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                onChange={e => setFormData({ ...formData, name: e.target.value })}
                 className="w-full pl-12 pr-4 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-green-200/70 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-green-400 focus:bg-white/20 transition-all duration-300"
                 required
               />
@@ -95,7 +97,7 @@ export const SignupForm: React.FC = () => {
                 type="email"
                 placeholder="Email address"
                 value={formData.email}
-                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                onChange={e => setFormData({ ...formData, email: e.target.value })}
                 className="w-full pl-12 pr-4 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-green-200/70 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-green-400 focus:bg-white/20 transition-all duration-300"
                 required
               />
@@ -106,16 +108,24 @@ export const SignupForm: React.FC = () => {
               <UserCheck className="absolute left-4 top-4 w-5 h-5 text-green-300 group-focus-within:text-white transition-colors" />
               <select
                 value={formData.gender}
-                onChange={(e) => setFormData({ ...formData, gender: e.target.value })}
+                onChange={e => setFormData({ ...formData, gender: e.target.value })}
                 title="Select your gender"
                 aria-label="Gender selection"
                 className="w-full pl-12 pr-4 py-4 bg-white/10 border border-white/20 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-green-400 focus:bg-white/20 transition-all duration-300"
                 required
               >
-                <option value="" className="bg-green-900 text-white">Select Gender</option>
-                <option value="male" className="bg-green-900 text-white">Male</option>
-                <option value="female" className="bg-green-900 text-white">Female</option>
-                <option value="other" className="bg-green-900 text-white">Other</option>
+                <option value="" className="bg-green-900 text-white">
+                  Select Gender
+                </option>
+                <option value="male" className="bg-green-900 text-white">
+                  Male
+                </option>
+                <option value="female" className="bg-green-900 text-white">
+                  Female
+                </option>
+                <option value="other" className="bg-green-900 text-white">
+                  Other
+                </option>
               </select>
             </div>
 
@@ -125,7 +135,7 @@ export const SignupForm: React.FC = () => {
                 type={showPassword ? 'text' : 'password'}
                 placeholder="Password"
                 value={formData.password}
-                onChange={(e) => setFormData({ ...formData, password: e.target.value })}
+                onChange={e => setFormData({ ...formData, password: e.target.value })}
                 className="w-full pl-12 pr-14 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-green-200/70 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-green-400 focus:bg-white/20 transition-all duration-300"
                 required
               />
@@ -144,7 +154,7 @@ export const SignupForm: React.FC = () => {
                 type={showConfirmPassword ? 'text' : 'password'}
                 placeholder="Confirm password"
                 value={formData.confirmPassword}
-                onChange={(e) => setFormData({ ...formData, confirmPassword: e.target.value })}
+                onChange={e => setFormData({ ...formData, confirmPassword: e.target.value })}
                 className="w-full pl-12 pr-14 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-green-200/70 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-green-400 focus:bg-white/20 transition-all duration-300"
                 required
               />
@@ -182,7 +192,10 @@ export const SignupForm: React.FC = () => {
           <div className="mt-8 text-center">
             <div className="text-green-100/80 text-lg">
               Already have an account?{' '}
-              <Link to="/login" className="text-green-300 hover:text-white font-bold transition-colors underline underline-offset-2">
+              <Link
+                to="/login"
+                className="text-green-300 hover:text-white font-bold transition-colors underline underline-offset-2"
+              >
                 Sign in
               </Link>
             </div>

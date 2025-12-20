@@ -12,7 +12,7 @@ export const ForgotPasswordForm: React.FC = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
-    
+
     const success = await resetPassword(email);
     if (success) {
       setIsSubmitted(true);
@@ -32,9 +32,7 @@ export const ForgotPasswordForm: React.FC = () => {
               </div>
             </div>
             <h2 className="text-2xl font-bold text-white mb-4">Check Your Email</h2>
-            <p className="text-blue-100 mb-6">
-              We've sent a password reset link to {email}
-            </p>
+            <p className="text-blue-100 mb-6">We've sent a password reset link to {email}</p>
             <Link
               to="/login"
               className="inline-flex items-center space-x-2 text-blue-200 hover:text-white transition-colors"
@@ -70,7 +68,7 @@ export const ForgotPasswordForm: React.FC = () => {
                   type="email"
                   placeholder="Email address"
                   value={email}
-                  onChange={(e) => setEmail(e.target.value)}
+                  onChange={e => setEmail(e.target.value)}
                   className="w-full pl-10 pr-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent transition-all"
                   required
                 />
@@ -78,9 +76,7 @@ export const ForgotPasswordForm: React.FC = () => {
             </div>
 
             {error && (
-              <div className="text-red-300 text-sm bg-red-500/20 p-3 rounded-lg">
-                {error}
-              </div>
+              <div className="text-red-300 text-sm bg-red-500/20 p-3 rounded-lg">{error}</div>
             )}
 
             <button
